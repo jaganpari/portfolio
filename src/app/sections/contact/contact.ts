@@ -40,6 +40,7 @@ export class Contact {
   contactForm = this.fb.group({
     name: ['', Validators.required],
     email: ['', [Validators.required, Validators.email]],
+    phone: ['', [Validators.required]],
     message: ['', Validators.required]
   });
 
@@ -56,6 +57,7 @@ export class Contact {
       {
         name: this.contactForm.value.name,
         email: this.contactForm.value.email,
+        phone: this.contactForm.value.phone,
         message: this.contactForm.value.message
       },
       'wrp_AqemDG7bObn32'
